@@ -107,4 +107,5 @@ w0007-vinyl-record-archive/
 
 ## Design Direction
 
-Classic obsidian amber: canvas `#000000`, accent `#ff9500`, primary button `#ff9500`. Display headings use `'Newsreader', Georgia, 'Times New Roman', serif` and interface copy uses `'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`.
+Zine poster record shop: ticker masthead, oversized poster typography, rotated hero sleeve with offset shadows, yellow story block, sticker-like chips, crate cards with offset shadows, and ticket-stub drawer. Bespoke stylesheet: `src/styles/site.css`.
+
