@@ -1,0 +1,10 @@
+{
+  "name": "w0007-vinyl-record-archive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Design stock vinyl record shop scaffold with record catalog, staff charts, listening notes, and want list.",
+  "scripts": {
+    "serve": "python3 -m http.server 4316 --bind 127.0.0.1"
+  },
+  "author": "gtkrshnaaa"
+}
