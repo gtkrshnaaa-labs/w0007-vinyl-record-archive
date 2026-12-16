@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-16T10:12:24.045470Z",
+  "updated_at": "2026-12-16T11:45:58.457471Z",
   "project": "Needle & Press Records",
   "packages": [
     {
       "id": "task-002-vinyl-record-archive",
       "path": "tasks/task-002-vinyl-record-archive",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
       "evidence": "17/17",
-      "seal": "0f694fb859a10ff25359d0ec0a4c099382ff855b0d33ec97f293b91748c0fd4a"
+      "seal": "f947ea181d48774d1f7162a6576be0d086f2894b55492a546bfa7738bbe85c38"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 11,
     "accessibility_violations": 0
   },
-  "seal": "357e82b3346b2930aeb11df49fcf6b4ba608aeaf78563a23d13a4079aa27ddee"
+  "seal": "8a61df99783bc61ed893e2a8cf6c4d7b4d4c5a5ed7576f40e70fc4e573d3a053"
 }

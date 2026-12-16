@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Needle & Press Records",
-  "updated_at": "2026-12-16T10:12:24.045470Z",
+  "updated_at": "2026-12-16T11:45:58.457471Z",
   "packages": [
     {
       "id": "task-002-vinyl-record-archive",
       "path": "tasks/task-002-vinyl-record-archive",
       "status": "verified",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
-      "seal": "0f694fb859a10ff25359d0ec0a4c099382ff855b0d33ec97f293b91748c0fd4a"
+      "seal": "f947ea181d48774d1f7162a6576be0d086f2894b55492a546bfa7738bbe85c38"
     }
   ]
 }
