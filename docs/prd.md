@@ -3,7 +3,7 @@
 - Repository: `w0007-vinyl-record-archive`
 - Concept: Vinyl record shop and archive
 - Owner: gtkrshnaaa
-- Status: Scaffold template
+- Status: Implemented (v1)
 - Design direction: Classic obsidian amber
 
 ## 1. Product Summary
@@ -69,3 +69,6 @@ Classic obsidian amber theme with a black canvas, charcoal surfaces, amber accen
 
 ## 13. Scaffold Status
 This repo contains the PRD, themed shell, placeholder routes, Docker config, and lifecycle scripts. Data, content, interactions, and tests follow later.
+
+## 14. Implementation Status
+All PRD routes, data models, interactions, Three.js item renders, automated Playwright checks, and verification evidence are implemented in v1.

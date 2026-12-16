@@ -4,7 +4,7 @@
     <base href="./" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Needle & Press Records | Vinyl record shop and archive</title>
+    <title>Needle &amp; Press Records | Vinyl record shop and archive</title>
     <meta name="description" content="Design stock vinyl record shop scaffold with record catalog, staff charts, listening notes, and want list." />
     <meta name="author" content="gtkrshnaaa" />
     <meta name="creator" content="gtkrshnaaa" />
@@ -17,58 +17,104 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="home">
+  <body data-page="home" data-nav="home">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
     <main id="main-content" class="page-main" tabindex="-1">
-      <section class="page-hero">
-        <p class="eyebrow">Vinyl shop and archive</p>
-        <h1>Records worth pulling from the crate.</h1>
-        <p class="lede">A design stock vinyl shop scaffold with a filterable archive, staff charts, listening notes, and a persistent want list.</p>
-      </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">Vinyl shop and archive</p>
+            <h1 id="hero-title">Records worth pulling from the crate.</h1>
+            <p class="lede">A tightly edited wall of second-hand and small-press records, weekly staff charts, and a listening bench in the back room.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="pages/records.html">Dig the archive</a>
+              <a class="btn btn--ghost" href="pages/charts.html">See staff charts</a>
+            </div>
+          </div>
+          <div class="hero__media" style="--tint: #e8e2d4">
+            <img src="assets/images/items/blue-hour-sessions.png" alt="Blue Hour Sessions" width="720" height="720" decoding="async" />
+            <span class="badge">Staff pick</span>
           </div>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Record catalog template</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Record detail template</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Charts and visit routes</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+      </section>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Featured</p>
+            <h2 id="featured-title">Start with three records.</h2>
+          </div>
+          <a class="text-link" href="pages/records.html">View all records</a>
+        </div>
+        <div id="featured-grid" class="item-grid item-grid--three"></div>
+      </section>
+
+      <section class="story-band" aria-labelledby="story-title">
+        <div class="story-band__inner">
+          <div>
+            <p class="eyebrow">About the record list</p>
+            <h2 id="story-title">Every record gets a listen before it hits the wall.</h2>
+            <p>We clean, grade, and play each record before it reaches the crate. If there is a scratch, a warp, or a sleeve note worth knowing, it is written on the card.</p>
+            <a class="text-link" href="pages/journal.html">Read the listening notes</a>
+          </div>
+          <dl class="fact-row"><div><dt>Open</dt><dd>Wed - Sun, 12:00 - 19:00</dd></div><div><dt>Listening bench</dt><dd>Two turntables</dd></div><div><dt>New arrivals</dt><dd>Every Friday</dd></div></dl>
         </div>
       </section>
 
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+      <section class="section" aria-labelledby="home-journal-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Listening notes</p>
+            <h2 id="home-journal-title">Notes from the listening room.</h2>
+          </div>
+          <a class="text-link" href="pages/journal.html">Read all notes</a>
+        </div>
+        <div id="journal-preview" class="journal-preview"></div>
+      </section>
+
+      <section class="visit-band" aria-labelledby="visit-title">
+        <div class="visit-band__inner">
+          <div>
+            <p class="eyebrow">Visit</p>
+            <h2 id="visit-title">Bring a record you love, leave with three new ones.</h2>
+            <p>The shop is small, the listening bench is open, and trade-ins are welcome on Saturdays.</p>
+          </div>
+          <div class="visit-band__meta">
+            <div><span>Open</span><strong>Wed - Sun, 12:00 - 19:00</strong></div><div><span>Shop</span><strong>5 Press Alley</strong></div>
+            <a class="btn btn--primary btn--sm" href="pages/visit.html">Plan your visit</a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>
